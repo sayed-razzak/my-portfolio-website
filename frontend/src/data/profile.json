@@ -1,0 +1,30 @@
+{
+  "name": "Sayed Abdul Rajjak",
+  "role": "AI Enthusiast | Full Stack Developer",
+  "tagline": "Building modern web applications and intelligent solutions using React, Django, and Machine Learning.",
+  "open_to_work": true,
+  "about": "I am a final-year Computer Science student passionate about full-stack development, clean UI design, and solving real-world problems through technology. I enjoy building responsive and scalable web applications using React and Django. Alongside web development, I am actively exploring machine learning and its applications across different domains.",
+  "tech_stack": [
+    {
+      "category": "Frontend",
+      "items": ["React", "JavaScript", "HTML", "CSS"]
+    },
+    {
+      "category": "Backend",
+      "items": ["Django", "Python", "REST API"]
+    },
+    {
+      "category": "Machine Learning",
+      "items": ["Machine Learning", "Image Processing"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git", "GitHub", "VS Code"]
+    }
+  ],
+  "socials": {
+    "github": "https://github.com/sayed-razzak",
+    "linkedin": "https://www.linkedin.com/in/sayed-abdul-rajjak-745875176/",
+    "instagram": "https://www.instagram.com/heyy_badsha/"
+  }
+}
